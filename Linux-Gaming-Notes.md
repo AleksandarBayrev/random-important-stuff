@@ -6,3 +6,5 @@
 * `WINE_CPU_TOPOLOGY=4:0,1,2,3 %command%`
 # PES 2019
 * To install it via Lutris run winetricks and install `vcrun6sp6` and `mfc42`
+# DIRT RALLY
+* Use `WINE_CPU_TOPOLOGY=8:0,1,2,3,4,5,6,7 %command%` to launch the game (limit to 8 cores, otherwise it won't launch)
